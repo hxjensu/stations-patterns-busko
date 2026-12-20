@@ -15,10 +15,10 @@
 | Отчёт | Четыре паттерна, фрагменты, признаки, назначение, ответы, вывод |
 | Перенос файлов | Готовые файлы вместо патчей; промежуточная версия StationDescriber отдельно |
 | Maven | `mvn --batch-mode --no-transfer-progress test`: 12/12, 0 ошибок |
-| GitHub | Публикация в hxjensu/stations-patterns-busko ожидает доступ с правом push; Actions и PR ещё не запускались |
+| GitHub | PR #1 в hxjensu/stations-patterns-busko открыт в main; проверяющие не назначены; GitHub Actions Maven tests — success |
 
 Тестирование: Eclipse ECJ 3.39.0 с целевым уровнем Java 17, JUnit Platform Console 1.10.2 с JUnit Jupiter 5.10.2, Java runtime 21. Подлинные логи в test-results.
 
-После публикации на GitHub требуется получить реальный статус Maven tests в PR. Локальный результат не является результатом GitHub Actions.
+GitHub Actions Maven tests для PR #1 завершился успешно.
 
-Локально успешно выполнены Maven тесты, включая BorderStationTest, и запущен Main. Удалённый CI ещё не запускался.
+Локально успешно выполнены Maven тесты, включая BorderStationTest, и запущен Main. GitHub Actions Maven tests завершился успешно.

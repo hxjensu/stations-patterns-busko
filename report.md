@@ -117,7 +117,7 @@ return station.getName() + ": " + description;
 
 Проверка `mvn --batch-mode --no-transfer-progress test` завершилась успешно: 12 тестов, 0 ошибок и пропусков. Все четыре исходных файла тестов остались без изменений. Класс Main успешно запущен; тарифный расчёт составил 120.0.
 
-Workflow Maven tests использует Java 17 и запускает `mvn test` при push в `lab11` и при pull request в `main`. Результат GitHub Actions появится после публикации ветки и PR.
+Workflow Maven tests использует Java 17 и запускает `mvn test` при push в `lab11` и при pull request в `main`. Проверка GitHub Actions для PR завершилась успешно.
 
 ### 8. Контрольные вопросы
 
