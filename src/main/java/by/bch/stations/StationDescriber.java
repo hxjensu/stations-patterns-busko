@@ -8,7 +8,8 @@ public class StationDescriber {
     private static final Map<StationType, String> DESCRIPTIONS = Map.of(
             StationType.PASSENGER, "пассажирская станция, посадка и высадка",
             StationType.FREIGHT, "грузовая станция, погрузка и выгрузка",
-            StationType.SORTING, "сортировочная станция, формирование составов"
+            StationType.SORTING, "сортировочная станция, формирование составов",
+            StationType.BORDER, "пограничная станция, таможенный контроль"
     );
 
     public String describe(Station station) {
